@@ -1,0 +1,12 @@
+PLAYBOOK-2026-11-30 STRATEGY (Meta ads, Bangladesh COD food shop). Source of truth: this file, synced into the engine every few hours.
+1) Creative is the targeting: 4-6 structurally different concepts per product (taste ASMR, unboxing first bite, problem-solution, making/origin, real customer reaction, gift/family, price plus delivery clarity). Never cosmetic variants of one idea.
+2) Format: vertical 9:16, 15-30s, hook in first 3s, captions plus sound, lo-fi real phone footage, close-ups, crunch/pour sound. Real photos only.
+3) Fatigue: hook rate under 25 percent, or 7-day frequency over 3, or CTR down 20 percent in 3 days means refresh the opener or add a new concept. Ads last about 2-4 weeks.
+4) Learning: Meta needs about 50 results per ad set per week; at 4 USD CPA that is about 28 USD/day per ad set, so prefer fewer ad sets, add new concepts as extra ads inside the winning ad set, make one significant edit at a time.
+5) Budget: 70-80 percent proven, 10-20 percent tests. A test ad gets 3-5x target CPA before a verdict; pause a test ad at about 2x CPA spend with zero sales; scale winners at most 20 percent per 72 hours; best campaign always keeps the highest budget.
+6) Audience: broad Bangladesh is the control; test one Advantage+ audience arm at equal budget; men 25-34 is a creative persona, not a filter; never retarget page likes or engagers.
+7) Tracking: pixel and server events need the same event_name and event_id; judge by confirmed orders, not raw Purchase.
+8) Checkout: delivery charge is 100 taka everywhere. Product page does not show it, so the checkout total jumps (650 to 750): say 100 taka delivery and COD in the ad and near the price. Trust: real photos, clear price, contact, return policy, reviews.
+9) Test Bangla vs Banglish copy. Keep hooks short.
+10) Season Dec-Feb winter: pitha, khejur gur, patali gur, family gatherings, weddings; lead with winter-morning and family angles.
+11) Escalation: real cost per confirmed order above 4-5 USD means deeper analysis and possible audience change; after 8 USD spend send the owner a suggested action and follow the reply.
