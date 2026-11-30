@@ -7,6 +7,6 @@ PLAYBOOK-2026-11-30 STRATEGY (Meta ads, Bangladesh COD food shop). Source of tru
 6) Audience: broad Bangladesh is the control; test one Advantage+ audience arm at equal budget; men 25-34 is a creative persona, not a filter; never retarget page likes or engagers.
 7) Tracking: pixel and server events need the same event_name and event_id; judge by confirmed orders, not raw Purchase.
 8) Checkout: delivery charge is 100 taka everywhere. Product page does not show it, so the checkout total jumps (650 to 750): say 100 taka delivery and COD in the ad and near the price. Trust: real photos, clear price, contact, return policy, reviews.
-9) Test Bangla vs Banglish copy. Keep hooks short.
+9) Ad copy is ALWAYS in Bangla script. Never Banglish or romanized Bangla in any ad, headline or caption; no Bangla-vs-Banglish test. Keep hooks short.
 10) Season Dec-Feb winter: pitha, khejur gur, patali gur, family gatherings, weddings; lead with winter-morning and family angles.
 11) Escalation: real cost per confirmed order above 4-5 USD means deeper analysis and possible audience change; after 8 USD spend send the owner a suggested action and follow the reply.
