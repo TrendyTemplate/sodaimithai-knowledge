@@ -10,3 +10,4 @@ PLAYBOOK-2026-11-30 STRATEGY (Meta ads, Bangladesh COD food shop). Source of tru
 9) Ad copy is ALWAYS in Bangla script. Never Banglish or romanized Bangla in any ad, headline or caption; no Bangla-vs-Banglish test. Keep hooks short.
 10) Season Dec-Feb winter: pitha, khejur gur, patali gur, family gatherings, weddings; lead with winter-morning and family angles.
 11) Escalation: real cost per confirmed order above 4-5 USD means deeper analysis and possible audience change; after 8 USD spend send the owner a suggested action and follow the reply.
+12) Cancel drivers (793 real orders, Dec 2026): address under 30 chars cancels 61-93% vs 60+ chars 14%; one-word name 52%; Dhaka 27% vs Rajshahi 64%, Khulna 50%, Chittagong 48%; repeat phone after a cancel 44%; order value 1200+ 48%. Keep targeting Dhaka-first, exclude cancel-only customers, never optimise for cheap curiosity clicks, and tell buyers in the ad copy to write full name, full address and a working phone.
