@@ -15,3 +15,4 @@ PLAYBOOK-2026-11-30 STRATEGY (Meta ads, Bangladesh COD food shop). Source of tru
 13) Andromeda 2 (2026): Meta wants diversity, not volume; near-identical ads muddy tests and fake winners. Count concepts, not ads: 6-12 truly different creatives per ad set, new concepts every 7-14 days, 75 percent proven / 25 percent tests.
 14) COD true cost = spend divided by delivered and collected orders; flagged test orders never count as sales.
 15) New or re-pointed ads and new landing pages restart learning with slow delivery for 2-3 days. Judge only after about 12 USD spend and 3-4 days. Ad angle must match the landing page top section.
+16) Stability: after any edit let ads run 5-7 days; one big change at a time. Keep only the best-potential product ads running; spreading small budget over many campaigns starves learning. Fix conversion (page, offer, trust) before touching budget.
